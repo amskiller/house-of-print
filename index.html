@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOUSE OF PRINT - Impression & Services</title>
+    <!-- Lien pour les icônes FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* === STYLE GLOBAL === */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0a0a0a;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* === TYPOGRAPHIE === */
+        h1, h2, h3 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        h1 span, h2 span {
+            color: #00ffff;
+            text-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+            padding-bottom: 20px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: #00ffff;
+            box-shadow: 0 0 10px #00ffff;
+        }
+
+        /* === BOUTONS === */
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: transparent;
+            border: 2px solid #00ffff;
+            color: #00ffff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            box-shadow: 0 0 10px rgba(0, 255, 255, 0.3);
+        }
+
+        .btn:hover {
+            background: #00ffff;
+            color: #0a0a0a;
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.8);
+        }
+
+        /* === EN-TÊTE === */
+        header {
+            background: rgba(10, 10, 10, 0.95);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #333;
+            padding: 15px 0;
+        }
+
+        header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-img {
+            width: 50px;
+            height: 50px;
+            background: #00ffff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #0a0a0a;
+            font-weight: bold;
+            font-size: 1.2rem;
+            box-shadow: 0 0 20px #00ffff;
+        }
+
+        .logo h1 {
+            font-size: 1.5rem;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            flex-wrap: wrap;
+        }
+
+        nav ul li a {
+            color: #e0e0e0;
+            text-decoration: none;
+            padding: 8px 12px;
+            transition: color 0.3s;
+            font-size: 0.9rem;
+        }
+
+        nav ul li a:hover {
+            color: #00ffff;
+        }
+
+        /* === SECTION HERO === */
+        .hero {
+            min-height: 70vh;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1522201949034-50750c6f5e04?w=800&q=80');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            padding: 60px 0;
+        }
+
+        .hero-content h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+            color: #ccc;
+        }
+
+        /* === SERVICES === */
+        .services {
+            padding: 60px 0;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+
+        .service-card {
+            background: #111;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            border: 1px solid #333;
+            transition: all 0.3s;
+        }
+
+        .service-card:hover {
+            border-color: #00ffff;
+            box-shadow: 0 5px 20px rgba(0, 255, 255, 0.2);
+        }
+
+        .service-card i {
+            font-size: 2.5rem;
+            color: #00ffff;
+            margin-bottom: 15px;
+            text-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+        }
+
+        .service-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+        .service-card p {
+            color: #bbb;
+            font-size: 0.95rem;
+        }
+
+        .service-highlight {
+            color: #00ffff !important;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        /* === COMING SOON === */
+        .coming-soon {
+            text-align: center;
+            padding: 30px;
+            background: #111;
+            border-radius: 10px;
+            border: 1px dashed #00ffff;
+        }
+
+        .coming-soon h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+
+        .soon-icons {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            font-size: 1.2rem;
+        }
+
+        .soon-icons span {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            justify-content: center;
+        }
+
+        .soon-icons i {
+            color: #00ffff;
+            width: 25px;
+        }
+
+        /* === GALERIE === */
+        .gallery {
+            padding: 60px 0;
+            background: #111;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 10px;
+            height: 200px;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .gallery-item .overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, #000);
+            color: white;
+            padding: 15px;
+        }
+
+        /* === CONTACT === */
+        .contact {
+            padding: 60px 0;
+        }
+
+        .contact-content {
+            max-width: 100%;
+        }
+
+        .contact-info {
+            background: #111;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        .contact-info p {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            word-break: break-word;
+        }
+
+        .contact-info i {
+            color: #00ffff;
+            font-size: 1.2rem;
+            width: 25px;
+            flex-shrink: 0;
+        }
+
+        .contact-info a {
+            color: #00ffff;
+            text-decoration: none;
+            word-break: break-all;
+        }
+
+        /* === BOUTONS WHATSAPP === */
+        .whatsapp-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .whatsapp-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s;
+            font-size: 1rem;
+        }
+
+        .whatsapp-btn i {
+            font-size: 1.3rem;
+        }
+
+        .whatsapp-btn.devis {
+            background: #25D366;
+            color: white;
+        }
+
+        .whatsapp-btn.assistance {
+            background: #0a0a0a;
+            color: #25D366;
+            border: 2px solid #25D366;
+        }
+
+        .whatsapp-btn.assistance:hover {
+            background: #25D366;
+            color: #0a0a0a;
+        }
+
+        /* === EMAILS === */
+        .emails {
+            background: #111;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .emails p {
+            margin: 10px 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .emails i {
+            color: #00ffff;
+        }
+
+        .emails a {
+            color: #00ffff;
+            text-decoration: none;
+        }
+
+        /* === FORMULAIRE === */
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            padding: 12px;
+            background: #111;
+            border: 1px solid #333;
+            color: white;
+            border-radius: 5px;
+            width: 100%;
+        }
+
+        .contact-form button {
+            width: 100%;
+            padding: 12px;
+        }
+
+        /* === FOOTER === */
+        footer {
+            background: #111;
+            padding: 25px 0;
+            border-top: 1px solid #333;
+            text-align: center;
+        }
+
+        footer p {
+            margin-bottom: 15px;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .footer-links a {
+            color: #e0e0e0;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .footer-links a:hover {
+            color: #00ffff;
+        }
+    </style>
+</head>
+<body>
+    <!-- EN-TÊTE -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <div class="logo-img">HP</div>
+                <h1>HOUSE OF <span>PRINT</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#accueil">Accueil</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#galerie">Galerie</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- SECTION HERO -->
+    <section id="accueil" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>L'impression qui sort du cadre.<br>L'assistance qui vous simplifie la vie.</h2>
+                <p>Flyers, cartes de visite, portraits photo, assistance informatique... HOUSE OF PRINT est votre partenaire à Lubumbashi.</p>
+                <a href="#services" class="btn">Découvrir nos services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION SERVICES -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Nos <span>Services</span></h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-print"></i>
+                    <h3>Impression & Documents</h3>
+                    <p>Flyers, cartes de visite, affiches, formats A4, papier photo. Tous supports !</p>
+                    <p class="service-highlight"><i class="fas fa-graduation-cap"></i> Étudiants : rapports, mémoires (tarifs préférentiels)</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-camera-retro"></i>
+                    <h3>Portrait & Décoration</h3>
+                    <p>Transformez vos photos en œuvres d'art : portraits, agrandissements, impressions sur toile pour votre intérieur.</p>
+                </div>
+
+                <div class="service-card">
+                    <i class="fas fa-laptop"></i>
+                    <h3>Assistance Informatique</h3>
+                    <p>Dépannage, maintenance, conseils et configuration. On vous aide à distance ou sur place !</p>
+                </div>
+            </div>
+
+            <div class="coming-soon">
+                <h3>Bientôt disponible :</h3>
+                <div class="soon-icons">
+                    <span><i class="fas fa-mug-hot"></i> Mugs personnalisés</span>
+                    <span><i class="fas fa-tshirt"></i> Polos & Casquettes</span>
+                    <span><i class="fas fa-image"></i> Grandes affiches</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION GALERIE -->
+    <section id="galerie" class="gallery">
+        <div class="container">
+            <h2 class="section-title">Galerie <span>réalisations</span></h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1586075010923-9dd4570fb338?w=400&q=80" alt="Flyers">
+                    <div class="overlay">Flyers & Cartes</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?w=400&q=80" alt="Portrait">
+                    <div class="overlay">Portraits encadrés</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=400&q=80" alt="Documents">
+                    <div class="overlay">Rapports académiques</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1562577309-4932fdd64cd1?w=400&q=80" alt="Décoration">
+                    <div class="overlay">Décoration intérieure</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION CONTACT -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contactez-<span>nous</span></h2>
+            <div class="contact-content">
+                <!-- Coordonnées -->
+                <div class="contact-info">
+                    <p><i class="fas fa-map-marker-alt"></i> 9FHH+VV7 LUBUMBASHI, République Démocratique du Congo</p>
+                    <p><i class="fas fa-clock"></i> Lun-Ven: 9h-19h | Sam: 10h-17h</p>
+                </div>
+
+                <!-- Emails -->
+                <div class="emails">
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:micheeeamisi04@gmail.com">micheeeamisi04@gmail.com</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:Divinbasusu31@gmail.com">Divinbasusu31@gmail.com</a></p>
+                </div>
+
+                <!-- BOUTONS WHATSAPP -->
+                <div class="whatsapp-buttons">
+                    <a href="https://wa.me/243977774024" target="_blank" class="whatsapp-btn devis">
+                        <i class="fab fa-whatsapp"></i> Devis Impression
+                    </a>
+                    <a href="https://wa.me/243834899636" target="_blank" class="whatsapp-btn assistance">
+                        <i class="fab fa-whatsapp"></i> Assistance Technique
+                    </a>
+                </div>
+
+                <!-- Formulaire de contact -->
+                <form class="contact-form">
+                    <input type="text" placeholder="Votre nom" required>
+                    <input type="email" placeholder="Votre email" required>
+                    <textarea placeholder="Votre message" rows="4" required></textarea>
+                    <button type="submit" class="btn">Envoyer le message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 HOUSE OF PRINT - Lubumbashi, RDC</p>
+            <div class="footer-links">
+                <a href="https://wa.me/243977774024" target="_blank"><i class="fab fa-whatsapp"></i> Devis</a>
+                <a href="https://wa.me/243834899636" target="_blank"><i class="fab fa-whatsapp"></i> Assistance</a>
+                <a href="mailto:micheeeamisi04@gmail.com"><i class="fas fa-envelope"></i> Email</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+    
+  </body>
+  
+</html>
